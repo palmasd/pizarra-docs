@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pizarra theme documentation</title>
+<meta name="description" content="Documentation for Pizarra, a Shopify theme for bag and backpack brands that sell one product: setup, spec sheet hero, pack planner, sections, product page, cart and FAQ.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700&family=Unbounded:wght@700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="brand" href="./">Pizarra <span>Docs</span></a>
+  <nav aria-label="Site"><a href="./" aria-current="page">Documentation</a><a href="support.html">Support</a></nav>
+</header>
+
+<div class="layout">
+<aside class="toc" aria-label="Contents">
+  <p class="label">Contents</p>
+  <ol>
+    <li><a href="#start">Getting started</a></li>
+    <li><a href="#settings">Theme settings</a></li>
+    <li><a href="#hero">Hero product</a></li>
+    <li><a href="#planner">Pack planner</a></li>
+    <li><a href="#comparison">Comparison table</a></li>
+    <li><a href="#content">Content sections</a></li>
+    <li><a href="#product">Product page</a></li>
+    <li><a href="#collection">Collections and search</a></li>
+    <li><a href="#cart">Cart</a></li>
+    <li><a href="#header-footer">Header and footer</a></li>
+    <li><a href="#languages">Markets and languages</a></li>
+    <li><a href="#updates">Updating the theme</a></li>
+    <li><a href="#faq">FAQ</a></li>
+  </ol>
+</aside>
+
+<main id="main">
+<section class="intro">
+  <p class="label">Theme documentation</p>
+  <h1>Pizarra</h1>
+  <p class="lead">A Shopify theme for bag and backpack brands that sell one product. The home page is the product page: a spec sheet with the buy panel on the first screen, a pack planner where shoppers fill the open bag with their own things, and sections that compare it with other bags.</p>
+</section>
+
+<section id="start">
+  <h2><span class="num">01</span>Getting started</h2>
+  <ol class="steps">
+    <li><strong>Add the theme.</strong> In your Shopify admin go to <em>Online Store → Themes</em>, find Pizarra in the Theme Store and click <em>Add theme</em>. It arrives with a sample home page you can edit.</li>
+    <li><strong>Pick your hero product.</strong> Click <em>Customize</em>. On the home page, select the <em>Hero product</em> section and choose your bag. Under <em>Media layout</em>, keep <em>Spec sheet</em> or choose <em>Color cards</em> or <em>Gallery</em>.</li>
+    <li><strong>Fill in the specs.</strong> In the same section, edit the <em>Spec</em> blocks: capacity, size, weight, laptop size or anything else. They are shown in a row under the product images.</li>
+    <li><strong>Set up colors.</strong> In <em>Products</em>, open your product and connect the color option to the <em>Color</em> category metafield, or add a swatch to each value. When a shopper picks a color, the page takes its tint. Assign an image to each variant so the right bag is shown.</li>
+    <li><strong>Set up the pack planner.</strong> Upload a photo of your bag opened flat, then draw its compartments. See <a href="#planner">Pack planner</a>.</li>
+    <li><strong>Set up menus.</strong> In <em>Online Store → Navigation</em>, edit the main menu and footer menu, then select them in the Header and Footer sections.</li>
+  </ol>
+</section>
+
+<section id="settings">
+  <h2><span class="num">02</span>Theme settings</h2>
+  <p>Open <em>Customize → Theme settings</em> (the gear icon).</p>
+  <dl class="defs">
+    <dt>Logo</dt><dd>Logo image, logo width and favicon. Without a logo, the store name is shown.</dd>
+    <dt>Colors</dt><dd>Background, panels and cards, text, secondary text, lines and borders, button, button text, product color, sale price and accent.</dd>
+    <dt>Product color</dt><dd>The page takes a light tint from this color. On product pages and in the hero it follows the color of the selected variant. <em>Page tint from product color</em> sets how strong the tint is.</dd>
+    <dt>Variant colors</dt><dd>For option values without a swatch. Write one per line, for example <code>Olive: #5F6B45</code>.</dd>
+    <dt>Theme style</dt><dd><strong>Technical</strong> numbers each section, sets labels in capitals, draws stronger rules and puts product images on a measuring grid. <strong>Soft</strong> drops the numbers and the grid for a quieter look.</dd>
+    <dt>Accent</dt><dd>Used in the technical style behind section numbers and spec tags. Dark or light text is chosen automatically for contrast.</dd>
+    <dt>Typography</dt><dd>Heading and body fonts from the Shopify font library, heading size and heading letter spacing. Lower the letter spacing for wide display fonts so letters never touch.</dd>
+    <dt>Layout</dt><dd>Page width, side margin, button corner radius and panel corner radius.</dd>
+    <dt>Products</dt><dd>Show vendor and color swatches on product cards, and choose the card image ratio (square or portrait).</dd>
+    <dt>Social media</dt><dd>Links for Instagram, TikTok, Facebook, YouTube and Pinterest, shown in the footer.</dd>
+  </dl>
+</section>
+
+<section id="hero">
+  <h2><span class="num">03</span>Hero product</h2>
+  <p>The first section of the home page. It shows one product with its full buy panel, so shoppers can buy without leaving the home page.</p>
+  <dl class="defs">
+    <dt>Media layout</dt><dd><strong>Spec sheet</strong> puts the photo on a measuring grid with the specs underneath and a large title next to it. <strong>Color cards</strong> shows one card per color, using each variant's image. <strong>Gallery</strong> shows all product media.</dd>
+    <dt>Spec blocks</dt><dd>A label and a value, for example <em>Capacity / 28 L</em>. Use two to four. They appear under the images in the Spec sheet and Gallery layouts. On phones they move below the buy panel.</dd>
+    <dt>Giant wordmark</dt><dd>Optional. Shows the product name very large across the section. Use <em>Wordmark text</em> for a shorter name; three to six characters look best.</dd>
+    <dt>Sticky buy bar</dt><dd>Appears at the bottom of the screen once the buy panel scrolls out of view.</dd>
+    <dt>Blocks</dt><dd>Title, vendor, SKU, rating, price, description, variant picker, buy buttons, perks, text, collapsible row, Custom Liquid and app blocks. Drag blocks to reorder them.</dd>
+    <dt>Buy buttons</dt><dd>Quantity selector, add to cart, dynamic checkout buttons (Shop Pay, Apple Pay and others), pickup availability, subscription options and the recipient form for gift cards.</dd>
+  </dl>
+</section>
+
+<section id="planner">
+  <h2><span class="num">04</span>Pack planner</h2>
+  <p>Shoppers add what they would carry, by size or by measuring it, and watch it fill each compartment of the open bag. The planner adds up litres and kilos and checks the bag against cabin size limits. Their list is saved in their browser, so it is still there when they come back.</p>
+  <ol class="steps">
+    <li><strong>Photo.</strong> Upload a photo of the bag opened flat, shot from above, under <em>Photo of the open bag</em>. Without one, the featured image of the selected <em>Product</em> is used. <em>Zoom on phones</em> crops the margin round the bag so compartments are easier to read.</li>
+    <li><strong>Compartments.</strong> Add one <em>Compartment</em> block per pocket: a name, its capacity in litres, and its position on the photo as <em>Left edge</em>, <em>Top edge</em>, <em>Width</em> and <em>Height</em>, all in percent of the photo. 0/0 is the top-left corner. The total capacity is the sum of all compartments.</li>
+    <li><strong>Bag details.</strong> Fill in the weight of the empty bag and its height, width and depth in cm. They are used for the total weight and the size check.</li>
+    <li><strong>Item sizes.</strong> <em>Small</em>, <em>Medium</em> and <em>Large</em> set how many litres each size takes. Shoppers can also type exact measurements in cm.</li>
+    <li><strong>Quick-add items.</strong> Add <em>Quick-add item</em> blocks for common things (a laptop, clothes for three days, chargers). Each has a volume, a weight and a compartment. Turn on <em>Packed at first</em> to show it already in the bag on a shopper's first visit.</li>
+    <li><strong>Size limits.</strong> Add <em>Size limit</em> blocks for cabin or under-seat limits: a name, height, width and depth in cm, and an optional weight limit. Sides are compared longest to longest, so the bag can be turned.</li>
+  </ol>
+  <p class="note">Tip: if a compartment is over its capacity, it turns red and the summary says so. Check your coordinates in the theme editor preview: the outlines are drawn on top of the photo.</p>
+</section>
+
+<section id="comparison">
+  <h2><span class="num">05</span>Comparison table</h2>
+  <p>Your bag against two alternatives, for example an everyday backpack and a carry-on roller. Add one <em>Row</em> block per feature. Your product's column is highlighted, and shoppers switch between the two alternatives with the buttons above the table. Set the button caption with <em>Alternative picker label</em>.</p>
+</section>
+
+<section id="content">
+  <h2><span class="num">06</span>Content sections</h2>
+  <dl class="defs">
+    <dt>Testimonials</dt><dd>Quotes with an author and the color they bought. The color is shown as a dot next to their name.</dd>
+    <dt>FAQ</dt><dd>Question blocks shown as an accordion. Keep <em>Enable FAQ structured data</em> on so search engines can show your answers. Turn it off if another app already adds FAQ data.</dd>
+    <dt>Image with text</dt><dd>Image or video next to a heading, text and button. Use <em>Image on the right</em> to flip the layout.</dd>
+    <dt>Rich text</dt><dd>Subheading, heading, text and button blocks.</dd>
+    <dt>Product grid</dt><dd>Products from a collection, for example accessories, with an optional "View all" link.</dd>
+    <dt>Product recommendations</dt><dd>Related or complementary products, chosen by Shopify. Complementary products are set in the Search &amp; Discovery app.</dd>
+    <dt>Anatomy and Ritual steps</dt><dd>Also included. Anatomy shows numbered hotspots on an image; Ritual steps shows numbered steps, for example how to pack the bag.</dd>
+    <dt>Newsletter</dt><dd>Email signup. Subscribers appear in <em>Customers</em> with email marketing accepted.</dd>
+    <dt>Custom Liquid</dt><dd>Add your own Liquid or HTML, for example an embed code.</dd>
+  </dl>
+</section>
+
+<section id="product">
+  <h2><span class="num">07</span>Product page</h2>
+  <p>The <em>Product information</em> section uses the same blocks as Hero product. When a shopper changes variant, the price, media, availability, SKU, URL and page tint update without reloading the page.</p>
+  <ul>
+    <li><strong>Media:</strong> images, videos, YouTube and Vimeo links, and 3D models. Variant images are shown when their variant is selected.</li>
+    <li><strong>Quantity rules:</strong> minimum, maximum and increment rules from B2B catalogs are respected by the quantity selector.</li>
+    <li><strong>Subscriptions:</strong> products with selling plans show the plan options above the buy button.</li>
+    <li><strong>Collapsible rows:</strong> use them for materials, care, warranty, shipping and returns.</li>
+  </ul>
+</section>
+
+<section id="collection">
+  <h2><span class="num">08</span>Collections and search</h2>
+  <ul>
+    <li><strong>Filters:</strong> turn on <em>Enable filtering and sorting</em> in the collection section. Choose which filters appear in the Search &amp; Discovery app. Color filters show swatches.</li>
+    <li><strong>Collection grid:</strong> collection image, description, products per page and columns on desktop.</li>
+    <li><strong>Predictive search:</strong> the search icon in the header shows products, collections, pages and articles as the shopper types.</li>
+  </ul>
+</section>
+
+<section id="cart">
+  <h2><span class="num">09</span>Cart</h2>
+  <p>The cart page shows variant options, subscription plans, unit prices, applied discounts, an optional order note and accelerated checkout buttons. Quantities update without reloading the page. Turn the note on with <em>Show order notes</em>.</p>
+</section>
+
+<section id="header-footer">
+  <h2><span class="num">10</span>Header and footer</h2>
+  <dl class="defs">
+    <dt>Announcement bar</dt><dd>Up to three announcements, each with an optional link.</dd>
+    <dt>Header</dt><dd>Main menu, customer account menu and <em>Enable sticky header</em>.</dd>
+    <dt>Footer</dt><dd>Heading, footer menu, newsletter signup, Follow on Shop, country/region selector, language selector and payment icons.</dd>
+  </dl>
+</section>
+
+<section id="languages">
+  <h2><span class="num">11</span>Markets and languages</h2>
+  <p>Pizarra includes English, Spanish, French, German and Italian. To sell in other countries, add markets and currencies in <em>Settings → Markets</em> and turn on the country/region selector in the footer. To add a language, publish it in <em>Settings → Languages</em> and translate the theme texts with the Translate &amp; Adapt app.</p>
+</section>
+
+<section id="updates">
+  <h2><span class="num">12</span>Updating the theme</h2>
+  <p>When a new version is released, Shopify shows an update notice in <em>Online Store → Themes</em>. Updating adds a new copy of the theme with your settings and content. Preview it, then publish it.</p>
+  <p class="note">If you plan to edit the theme code, duplicate the theme first (<em>Actions → Duplicate</em>) and work on the copy. Code edits are not carried over when you update, and they are not covered by support. For custom work, we recommend hiring a <a href="https://www.shopify.com/partners/directory" rel="nofollow">Shopify Partner</a>.</p>
+</section>
+
+<section id="faq">
+  <h2><span class="num">13</span>FAQ</h2>
+  <details><summary>Can I use Pizarra with more than one product?</summary><p>Yes. Collections, search, product grids and recommendations work with any catalog size. The design is tuned for one hero bag and a few accessories.</p></details>
+  <details><summary>The page tint does not change when I pick a color.</summary><p>The tint follows swatch colors. Connect your color option to the Color category metafield, add a swatch to each value, or list the colors in <em>Variant colors</em> in Theme settings.</p></details>
+  <details><summary>The compartments do not line up with my photo.</summary><p>Edit each Compartment block's left edge, top edge, width and height. They are percentages of the photo, so a photo with less margin round the bag needs larger values.</p></details>
+  <details><summary>Can shoppers save their packing list?</summary><p>Yes. The list is kept in their browser, so it is still there when they come back on the same device. Nothing is sent to your store.</p></details>
+  <details><summary>Where do product ratings come from?</summary><p>From the <code>reviews.rating</code> metafield, which review apps such as Judge.me or Shopify's Product Reviews app fill in. Pizarra never shows ratings that do not exist.</p></details>
+  <details><summary>Does Pizarra support app blocks?</summary><p>Yes. Product sections accept app blocks, and every template supports app sections and the Custom Liquid section.</p></details>
+  <details><summary>I need help.</summary><p>Use the <a href="support.html">support form</a>. We answer within two business days.</p></details>
+</section>
+</main>
+</div>
+
+<footer class="foot"><span>Pizarra theme for Shopify · by David</span><a href="support.html">Contact support</a></footer>
+</body>
+</html>
